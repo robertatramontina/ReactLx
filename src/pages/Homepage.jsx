@@ -17,7 +17,7 @@ export function Homepage() {
             </p>
 
             <div>
-                <Link to="/christmas-gifts" className="btn btn-danger">
+                <Link to="/christmas-gifts" className="btn btn-success">
                     Consultar prendas
                 </Link>
             </div>
