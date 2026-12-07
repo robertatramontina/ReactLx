@@ -1,0 +1,56 @@
+.christmas-gifts {
+    --gift-primary: #702632;
+    --gift-secondary: #C6A15B;
+    --gift-background: #FAF6F0;
+    --gift-text: #30272A;
+
+    background-color: var(--gift-background);
+    color: var(--gift-text);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.christmas-gifts h1,
+.christmas-gifts h3,
+.christmas-gifts h5 {
+    color: var(--gift-primary);
+}
+
+.christmas-gifts .btn-success {
+    background-color: var(--gift-primary);
+    border-color: var(--gift-primary);
+    color: white;
+}
+
+.christmas-gifts .btn-secondary {
+    background-color: transparent;
+    border-color: var(--gift-primary);
+    color: var(--gift-primary);
+}
+
+.christmas-gifts .btn-secondary:hover {
+    background-color: var(--gift-primary);
+    color: white;
+}
+
+.christmas-gifts .list-group-item {
+    background-color: white;
+    border-color: #E5DDD3;
+    padding: 15px;
+}
+
+.christmas-gifts .list-group-item:hover {
+    background-color: #F0E5D3;
+}
+
+.christmas-gifts .btn-danger {
+    background-color: var(--gift-secondary);
+    border-color: var(--gift-secondary);
+    color: var(--gift-text);
+}
+
+.christmas-gifts .card {
+    border: 1px solid var(--gift-secondary);
+    border-radius: 12px;
+}
+

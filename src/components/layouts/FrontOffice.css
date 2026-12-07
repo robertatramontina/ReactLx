@@ -1,0 +1,25 @@
+.custom-navbar {
+    background-color: #702632;
+    border-bottom: 3px solid #C6A15B;
+}
+
+.custom-navbar .navbar-brand {
+    color: #FFFFFF;
+}
+
+.custom-navbar .nav-link {
+    color: #E8D9C5;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: #FFFFFF;
+}
+
+.custom-footer {
+    background-color: #702632;
+    color: #FFFFFF;
+    border-top: 3px solid #C6A15B;
+    padding: 20px;
+    text-align: center;
+}
